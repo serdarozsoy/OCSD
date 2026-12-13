@@ -1,0 +1,14 @@
+# Tested with Python 3.10 and CUDA 12.1.
+# Install PyTorch first, matching your CUDA version (https://pytorch.org), e.g.
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+numpy==2.1.1
+einops==0.8.0
+tqdm==4.66.5
+annoy==1.17.3
+numba==0.62.0
+matplotlib==3.10.6
+opencv-python==4.12.0.88
+
+# Humans in Kitchens toolkit (data loading, test split evaluator, kitchen geometry)
+hik @ git+https://github.com/jutanke/hik.git@7feadcda026dc1329acaa6035a6399fcd0328a27

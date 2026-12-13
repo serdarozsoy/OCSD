@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+
+# training outputs, predictions and rendered videos
+output/
+
+# datasets (download separately, or symlink to data/hik and data/hoim3)
+data/hik
+data/hoim3
+
+# model weights are distributed separately (see README)
+*.pt
+*.pkl
